@@ -1,0 +1,12 @@
+﻿Category,Hours,Percentage,,Window Title,Process Name,Category,Duration (min),% of Total Time,Last Active,Day of Week,Hour,,Total Time (hours),0.14
+Coding & Automation,0.14,97.12%,,guiMainWindow.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,3.2,36.73%,2025-05-01 15:57:59,Thursday,15,,Start Time,2025-05-01 15:52:04
+Other,0.00,2.88%,,● guiMainWindow.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,2.7,31.35%,2025-05-01 15:57:54,Thursday,15,,End Time,2025-05-01 15:57:59
+,,,,● categories.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,1.2,13.85%,2025-05-01 15:51:04,Thursday,15,,,
+,,,,TimeTamer,python.exe,Coding & Automation,0.5,5.96%,2025-05-01 15:51:58,Thursday,15,,,
+,,,,categories.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.3,3.65%,2025-05-01 15:51:06,Thursday,15,,,
+,,,,lev_ppt_to_video,WindowsTerminal.exe,Other,0.2,2.88%,2025-05-01 15:49:25,Thursday,15,,,
+,,,,guiStyles.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.2,2.12%,2025-05-01 15:52:10,Thursday,15,,,
+,,,,dataManager.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.2,1.92%,2025-05-01 15:51:22,Thursday,15,,,
+,,,,categoryManager.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.1,0.77%,2025-05-01 15:51:11,Thursday,15,,,
+,,,,timeUtils.py - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.1,0.58%,2025-05-01 15:51:26,Thursday,15,,,
+,,,,styles.qss - Untitled (Workspace) - Visual Studio Code,Code.exe,Coding & Automation,0.0,0.19%,2025-05-01 15:52:04,Thursday,15,,,
